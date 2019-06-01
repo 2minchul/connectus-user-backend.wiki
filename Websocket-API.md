@@ -50,6 +50,7 @@ URI : `/`
 #### request
 ```json
 {
+    "type": "update",
     "sequence_id": "ff70a4cd231",
     "id": "01050282038",
     "battery": 100,
