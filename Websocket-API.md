@@ -1,6 +1,3 @@
-# API Document
-
-## Websocket API
 
 URI : `/`
 
