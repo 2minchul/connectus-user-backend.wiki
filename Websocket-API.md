@@ -13,12 +13,12 @@ URI : `/`
   "type": "query",
   "query_type": "info",
   "my_info": {
-    "id": "01050282038",
-    "battery": 100,
-    "my_host": "192.168.0.1",
-    "connected_host": "192.168.100.12",
-    "is_online": false,
-    "gps": "37.495470,127.038855"
+    "id": "01050282038", # 필요없음
+    "battery": 100, # 있으면 보내고 없으면 null
+    "my_host": "192.168.0.1", # 필요없음
+    "connected_host": "192.168.100.12", # 필요없음
+    "is_online": false, # 필수
+    "gps": "37.495470,127.038855" # 필수
   }
 }
 ```
