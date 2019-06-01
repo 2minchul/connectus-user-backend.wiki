@@ -1,6 +1,27 @@
 
 URI : `/`
 
+### 내 정보
+
+#### request
+
+```json
+{
+  "sequence_id": "c9a01e456f",
+  "type": "client_info"
+}
+```
+
+#### response
+
+```json
+{
+  "sequence_id": "c9a01e456f",
+  "mac": "00-00-00-00-00-00",
+  "connected_host": "192.168.0.152"
+}
+```
+
 <hr />
 
 ### 그룹 정보
