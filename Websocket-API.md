@@ -131,3 +131,12 @@ URI : `/websocket`
   "status": "ok"
 }
 ```
+
+```json
+{
+  "sequence_id": "ac12f56df12",
+  "type": "msg",
+  "from": "{user_id}",
+  "msg": "help me!"
+}
+```
