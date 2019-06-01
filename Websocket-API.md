@@ -57,10 +57,10 @@ URI : `/websocket`
   },
   "users": [
     {
-      "user_id": "01044195689"
+      "user_id": "01044195689", "distance":1
     },
     {
-      "user_id": "01012345678"
+      "user_id": "01012345678", "distance":3
     }
   ]
 }
