@@ -1,5 +1,7 @@
 
-URI : `/`
+URI : `/websocket`
+
+<hr />
 
 ### 내 정보
 
