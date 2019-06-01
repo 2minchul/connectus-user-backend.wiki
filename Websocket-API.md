@@ -84,13 +84,20 @@ URI : `/`
 }
 ```
 
-##### msg_target
+##### msg_target (유저 -> 유저 or 관리자)
 
 | value    | description |
 |:--------:|:------------|
 | general  | 전체 채팅|
 | rescue | 구조팀 |
 
+##### msg_target (관리자 -> 유저)
+
+| value    | description |
+|:--------:|:------------|
+| general  | 전체 채팅|
+| notice | 공지사항 |
+| *user_id* | 핸드폰 번호 |
 
 ### response
 
