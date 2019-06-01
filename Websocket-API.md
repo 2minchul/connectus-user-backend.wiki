@@ -7,7 +7,7 @@ URI : `/`
 
 #### request
 
-```json
+```
 {
   "sequence_id": "a9df086ab23",
   "type": "query",
