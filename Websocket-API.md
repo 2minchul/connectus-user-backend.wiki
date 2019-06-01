@@ -18,7 +18,7 @@ URI : `/`
     "my_host": "192.168.0.1",
     "connected_host": "192.168.100.12",
     "is_online": false,
-    "gps": "37.4954178,127.0366575,17z"
+    "gps": "37.495470,127.038855"
   }
 }
 ```
@@ -56,7 +56,7 @@ URI : `/`
     "my_host": "192.168.0.1",
     "connected_host": "192.168.100.12",
     "is_online": false,
-    "gps":"37.4954178,127.0366575,17z"
+    "gps":"37.495470,127.038855"
 }
 ```
 
@@ -79,10 +79,18 @@ URI : `/`
 {
   "sequence_id": "b87a5c6e44a",
   "type": "msg",
-  "target": "general",
+  "target": "{msg_target}",
   "msg": "help me!"
 }
 ```
+
+**msg_target**
+
+| value    | description |
+|:--------:|:------------|
+| general  | 전체 채팅|
+| rescue | 구조팀 |
+
 
 ### response
 
